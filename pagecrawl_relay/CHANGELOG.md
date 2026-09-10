@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2
+
+Reports the real client version instead of `dev`, so Settings then Relays can tell you
+which build a box is running, and pins the client version the add-on builds rather
+than tracking `latest`. Picks up the client fix that stopped the settings page from
+rendering at all.
+
 ## 1.0.1
 
 Fixes the add-on failing to start with

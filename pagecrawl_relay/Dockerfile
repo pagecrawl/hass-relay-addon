@@ -7,10 +7,17 @@
 ARG BUILD_FROM
 
 FROM golang:1.23-alpine AS build
-ARG RELAY_VERSION=latest
+# Pinned, not "latest". An add-on version should mean one exact client build: with
+# latest, two boxes installing the same add-on version a week apart get different
+# relays, and neither can say which.
+ARG RELAY_VERSION=v0.1.4
 # CGO off: a static binary runs on the Home Assistant base image unchanged.
 ENV CGO_ENABLED=0
-RUN go install -trimpath -ldflags "-s -w" github.com/pagecrawl/pagecrawl-relay@${RELAY_VERSION} \
+# -X main.Version so the client reports its real version. `go install` injects nothing
+# by itself, so without this every add-on box reported "dev" in Settings -> Relays and
+# there was no way to tell which client a machine was running.
+RUN go install -trimpath -ldflags "-s -w -X main.Version=${RELAY_VERSION}" \
+      github.com/pagecrawl/pagecrawl-relay@${RELAY_VERSION} \
  && mv /go/bin/pagecrawl-relay /pagecrawl-relay
 
 FROM ${BUILD_FROM}

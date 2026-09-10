@@ -7,8 +7,7 @@ name: PageCrawl Relay
 version: "1.0.0"
 slug: pagecrawl_relay
 description: Route your PageCrawl checks through your own connection
-url: https://pagecrawl.io/help/relay
-codenotary: support@pagecrawl.io
+url: https://pagecrawl.io/help/features/article/pagecrawl-relay
 
 # Runs everywhere Home Assistant does, including a Raspberry Pi.
 arch:

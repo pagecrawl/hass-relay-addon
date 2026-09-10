@@ -4,7 +4,7 @@
 # on a home connection, which is exactly what a relay wants to be. If you have HA,
 # you have the ideal machine for this.
 name: PageCrawl Relay
-version: "1.0.0"
+version: "1.0.1"
 slug: pagecrawl_relay
 description: Route your PageCrawl checks through your own connection
 url: https://pagecrawl.io/help/features/article/pagecrawl-relay
@@ -30,6 +30,14 @@ ports: {}
 hassio_api: false
 homeassistant_api: false
 host_network: false
+
+# Let the base image's s6-overlay be PID 1.
+#
+# Without this the Supervisor adds Docker's own init in front of it, s6 finds it is
+# not PID 1, and the add-on dies immediately with
+# "s6-overlay-suexec: fatal: can only run as pid 1". Every add-on built on a Home
+# Assistant base image needs it; the default is true, which is wrong for all of them.
+init: false
 privileged: []
 
 options:

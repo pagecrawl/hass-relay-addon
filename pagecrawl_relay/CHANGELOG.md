@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1
+
+Fixes the add-on failing to start with
+`s6-overlay-suexec: fatal: can only run as pid 1`.
+
+The Home Assistant base images use s6-overlay as their init, which has to be PID 1.
+Without `init: false` the Supervisor puts Docker's own init in front of it, so s6
+found itself demoted and stopped at once. Also points the documentation link at the
+real help article instead of a page that did not exist.
+
 ## 1.0.0
 
 First release. Runs the PageCrawl Relay client as a Home Assistant add-on:

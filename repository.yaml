@@ -1,0 +1,7 @@
+# Home Assistant add-on repository.
+#
+# Users add this once, in Settings -> Add-ons -> Add-on Store -> ... -> Repositories:
+#   https://github.com/pagecrawl/hass-relay-addon
+name: PageCrawl
+url: https://pagecrawl.io
+maintainer: PageCrawl.io <support@pagecrawl.io>

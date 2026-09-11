@@ -1,6 +1,7 @@
 # Base image per architecture. Home Assistant's own Alpine bases include bashio,
 # which run.sh uses to read the add-on options.
 build_from:
-  aarch64: ghcr.io/home-assistant/aarch64-base:3.19
-  amd64: ghcr.io/home-assistant/amd64-base:3.19
-  armv7: ghcr.io/home-assistant/armv7-base:3.19
+  aarch64: ghcr.io/home-assistant/aarch64-base:3.24
+  amd64: ghcr.io/home-assistant/amd64-base:3.24
+  # Home Assistant does not publish newer ARMv7 base tags. Alpine 3.22 main remains supported.
+  armv7: ghcr.io/home-assistant/armv7-base:3.22

@@ -30,7 +30,7 @@ fi
 bashio::log.info "Checking this machine can relay..."
 if ! pagecrawl-relay -check; then
     bashio::log.warning "The self-check found problems (above). Starting anyway;"
-    bashio::log.warning "checks will fall back to PageCrawl's own proxies meanwhile."
+    bashio::log.warning "checks will follow their configured relay fallback setting."
 fi
 
 bashio::log.info "Starting PageCrawl Relay."

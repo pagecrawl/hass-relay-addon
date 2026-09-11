@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Update the Go toolchain and Home Assistant base images.
+- Clarify setup, network access, fallback behavior and local builds.
+- Keep the client pinned to `v0.1.4`. Unreleased client changes require a future
+  client release and an explicit add-on pin update.
+
 ## 1.0.2
 
 Reports the real client version instead of `dev`, so Settings then Relays can tell you

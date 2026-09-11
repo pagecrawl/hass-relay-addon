@@ -6,7 +6,7 @@
 # config.yaml) makes the install near-instant.
 ARG BUILD_FROM
 
-FROM golang:1.23-alpine AS build
+FROM golang:1.27.1-alpine3.24 AS build
 # Pinned, not "latest". An add-on version should mean one exact client build: with
 # latest, two boxes installing the same add-on version a week apart get different
 # relays, and neither can say which.

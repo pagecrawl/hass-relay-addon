@@ -4,7 +4,7 @@
 [![App version](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpagecrawl%2Fhass-relay-addon%2Fmain%2Fpagecrawl_relay%2Fconfig.yaml&query=%24.version&label=version&color=2955c3&style=for-the-badge)](pagecrawl_relay/CHANGELOG.md)
 [![License](https://img.shields.io/github/license/pagecrawl/hass-relay-addon?style=for-the-badge)](LICENSE)
 
-Run your PageCrawl monitors through your own internet connection using a machine
+Run your [PageCrawl](https://pagecrawl.io) monitors through your own internet connection using a machine
 that is already on. This repository packages the
 [PageCrawl Relay client](https://github.com/pagecrawl/pagecrawl-relay) for Home
 Assistant. The client source is maintained in that separate public repository.
@@ -73,7 +73,11 @@ modules. Runtime configuration is supplied by Home Assistant; to test the app
 there, follow the official [local app testing guide](https://developers.home-assistant.io/docs/apps/testing/)
 with the `pagecrawl_relay` directory.
 
-## Help and license
+## Help and resources
+
+- [PageCrawl Relay guide](https://pagecrawl.io/help/features/article/pagecrawl-relay): choosing a relay, assigning monitors and configuring fallback.
+- [PageCrawl Help Center](https://pagecrawl.io/help): guides for creating monitors, notifications and troubleshooting.
+- [Home Assistant integration guide](https://pagecrawl.io/help/integrations/article/home-assistant-integration): the optional integration for using monitor results as sensors in dashboards and automations.
 
 For setup help, contact [PageCrawl support](mailto:support@pagecrawl.io). Report
 packaging bugs in [this repository's issues](https://github.com/pagecrawl/hass-relay-addon/issues).

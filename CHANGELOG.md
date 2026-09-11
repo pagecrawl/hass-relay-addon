@@ -2,10 +2,14 @@
 
 ## Unreleased
 
-- Update the Go toolchain and Home Assistant base images.
-- Clarify setup, network access, fallback behavior and local builds.
-- Keep the client pinned to `v0.1.4`. Unreleased client changes require a future
-  client release and an explicit add-on pin update.
+- Update base images to Alpine 3.24 on AMD64/ARM64 and 3.22 on ARMv7, and build
+  with Go 1.27.1.
+- Correct the startup warning to describe the configured fallback policy.
+- Update Home Assistant Apps setup instructions and clarify network access,
+  HTTP privacy and fallback behavior.
+
+Note: The client remains pinned to `v0.1.4`. New client security and settings
+changes require a future client release and an add-on pin update.
 
 ## 1.0.2
 

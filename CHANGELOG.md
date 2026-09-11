@@ -1,15 +1,13 @@
 # Changelog
 
-## Unreleased
+## 1.0.3
 
-- Update base images to Alpine 3.24 on AMD64/ARM64 and 3.22 on ARMv7, and build
-  with Go 1.27.1.
+- Upgrade the relay client to v0.1.5 with stronger destination checks, bounded
+  connections and queued traffic, and safer token handling. Existing tokens remain valid.
+- Verify authentication during startup self-checks without interrupting an active relay.
 - Correct the startup warning to describe the configured fallback policy.
-- Update Home Assistant Apps setup instructions and clarify network access,
-  HTTP privacy and fallback behavior.
-
-Note: The client remains pinned to `v0.1.4`. New client security and settings
-changes require a future client release and an add-on pin update.
+- Refresh container base images and setup documentation, with installation badges
+  and links to PageCrawl's relay guide and Knowledge Center.
 
 ## 1.0.2
 

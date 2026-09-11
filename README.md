@@ -1,5 +1,9 @@
 # PageCrawl Relay add-on for Home Assistant
 
+[![Home Assistant App](https://img.shields.io/badge/Home_Assistant-App-41BDF5?style=for-the-badge&logo=homeassistant&logoColor=white)](https://www.home-assistant.io/apps/)
+[![App version](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpagecrawl%2Fhass-relay-addon%2Fmain%2Fpagecrawl_relay%2Fconfig.yaml&query=%24.version&label=version&color=2955c3&style=for-the-badge)](pagecrawl_relay/CHANGELOG.md)
+[![License](https://img.shields.io/github/license/pagecrawl/hass-relay-addon?style=for-the-badge)](LICENSE)
+
 Run your PageCrawl monitors through your own internet connection using a machine
 that is already on. This repository packages the
 [PageCrawl Relay client](https://github.com/pagecrawl/pagecrawl-relay) for Home
@@ -10,6 +14,10 @@ Assistant. The client source is maintained in that separate public repository.
 You need Home Assistant OS, a PageCrawl account with access to Relays, and an
 outbound internet connection. Home Assistant now calls add-ons
 [apps](https://www.home-assistant.io/apps/).
+
+Add the repository with this button, or follow the manual steps below:
+
+[![Open your Home Assistant instance and add the PageCrawl Relay app repository.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2Fpagecrawl%2Fhass-relay-addon)
 
 1. Open **Settings → Apps → Install app → ⋮ → Repositories** and add
    `https://github.com/pagecrawl/hass-relay-addon`.

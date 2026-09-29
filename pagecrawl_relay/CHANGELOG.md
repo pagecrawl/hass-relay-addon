@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.4
+
+- Upgrade the relay client to v0.1.7. A token the gateway has refused is now
+  reported in the log as needing replacement, instead of being retried as though
+  the connection had merely dropped. Existing tokens remain valid.
+- The self-check keeps the public exit address it finds, so the address monitored
+  sites see is reported rather than discovered and discarded.
+
 ## 1.0.3
 
 - Upgrade the relay client to v0.1.5 with stronger destination checks, bounded

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6
+
+- Upgrade the relay client to v0.1.15 and build it with Go 1.27.5, which fixes further
+  standard library vulnerabilities. Existing tokens remain valid.
+
 ## 1.0.5
 
 - Upgrade the relay client to v0.1.14. It refuses public addresses that lead back into

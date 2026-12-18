@@ -2,11 +2,11 @@
 # on their Home Assistant box is the code published in the client repository.
 ARG BUILD_FROM
 
-FROM golang:1.27.1-alpine3.24 AS build
+FROM golang:1.27.3-alpine3.24 AS build
 # Pinned, not "latest". An add-on version should mean one exact client build: with
 # latest, two boxes installing the same add-on version a week apart get different
 # relays, and neither can say which.
-ARG RELAY_VERSION=v0.1.7
+ARG RELAY_VERSION=v0.1.14
 # CGO off: a static binary runs on the Home Assistant base image unchanged.
 ENV CGO_ENABLED=0
 # -X main.Version so the client reports its real version. `go install` injects nothing

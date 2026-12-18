@@ -4,10 +4,10 @@
 # on a home connection, which is exactly what a relay wants to be. If you have HA,
 # you have the ideal machine for this.
 name: PageCrawl Relay
-version: "1.0.4"
+version: "1.0.5"
 slug: pagecrawl_relay
 description: Route your PageCrawl checks through your own connection
-url: https://pagecrawl.io/help/features/article/pagecrawl-relay
+url: https://pagecrawl.io/help/troubleshooting/article/pagecrawl-relay
 
 # Runs everywhere Home Assistant does, including a Raspberry Pi.
 arch:

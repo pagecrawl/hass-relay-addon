@@ -75,7 +75,7 @@ with the `pagecrawl_relay` directory.
 
 ## Help and resources
 
-- [PageCrawl Relay guide](https://pagecrawl.io/help/features/article/pagecrawl-relay): choosing a relay, assigning monitors and configuring fallback.
+- [PageCrawl Relay guide](https://pagecrawl.io/help/troubleshooting/article/pagecrawl-relay): choosing a relay, assigning monitors and configuring fallback.
 - [PageCrawl Help Center](https://pagecrawl.io/help): guides for creating monitors, notifications and troubleshooting.
 - [Home Assistant integration guide](https://pagecrawl.io/help/integrations/article/home-assistant-integration): the optional integration for using monitor results as sensors in dashboards and automations.
 

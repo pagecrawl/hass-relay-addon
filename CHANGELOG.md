@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.5
+
+- Upgrade the relay client to v0.1.14. It refuses public addresses that lead back into
+  the network the add-on runs on, as far as its container can see them, and more
+  reserved address ranges. A DNS proxy in "fake IP" mode (every name answering with a
+  198.18.x.x address) makes every site unreachable; turn that mode off for this host.
+  Existing tokens remain valid.
+- Build the relay client with Go 1.27.3, which includes standard library security fixes.
+
 ## 1.0.4
 
 - Upgrade the relay client to v0.1.7. A token the gateway has refused is now
